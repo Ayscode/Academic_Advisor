@@ -56,7 +56,7 @@
 
 1. <img src="https://img.icons8.com/ios-glyphs/20/git.png"/> <b>Clone the repository</b>
     ```sh
-    git clone https://github.com/Timmi-tech/LLM-Advisor.git
+    git clone https://github.com/Ayscode/Academic_Advisor
     ```
 2. <img src="https://img.icons8.com/ios-filled/20/settings.png"/> <b>Configure the database</b>
     - Update the PostgreSQL connection string in <code>Presentation/appsettings.json</code>
